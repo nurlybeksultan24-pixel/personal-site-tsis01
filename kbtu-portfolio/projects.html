@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Жобалар — Нұрлыбек Сұлтан</title>
+  <meta name="description" content="GitHub-тағы екі жобам.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/i18n.js" defer></script>
+  <script src="js/nav.js" defer></script>
+</head>
+<body data-page="projects">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Негізгі мазмұнға өту</a>
+  <header class="site-header">
+    <div class="wrap site-header__bar">
+      <a class="site-header__name" href="index.html" data-i18n="site.name">Нұрлыбек Сұлтан</a>
+      <div class="lang" role="group" aria-label="Сайт тілі" data-i18n-attr="aria-label:nav.langLabel">
+        <button type="button" class="lang__btn" data-lang="kk" lang="kk" aria-pressed="true">KK</button>
+        <button type="button" class="lang__btn" data-lang="ru" lang="ru" aria-pressed="false">RU</button>
+        <button type="button" class="lang__btn" data-lang="en" lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="icon icon--menu" aria-hidden="true"></span>
+        <span data-i18n="nav.menu">Мәзір</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Негізгі мәзір" data-i18n-attr="aria-label:nav.label">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html" data-i18n="nav.home">Басты бет</a></li>
+          <li><a class="site-nav__link" href="kbtu.html" data-i18n="nav.kbtu">ҚБТУ</a></li>
+          <li><a class="site-nav__link" href="subjects.html" data-i18n="nav.subjects">Пәндер</a></li>
+          <li><a class="site-nav__link" href="hobbies.html" data-i18n="nav.hobbies">Хобби</a></li>
+          <li><a class="site-nav__link" href="projects.html" aria-current="page" data-i18n="nav.projects">Жобалар</a></li>
+          <li><a class="site-nav__link" href="plans.html" data-i18n="nav.plans">Жоспарлар</a></li>
+          <li><a class="site-nav__link" href="contact.html" data-i18n="nav.contact">Байланыс</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="i18n-status" id="i18n-status" role="status" aria-live="polite"></div>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <div class="page-head">
+        <h1 class="page-head__title" data-i18n="projects.title">Жобалар</h1>
+        <p class="page-head__lead" data-i18n="projects.lead">GitHub-тағы екі жобам.</p>
+      </div>
+      <section aria-labelledby="projects-list-title">
+        <h2 class="visually-hidden" id="projects-list-title" data-i18n="projects.listTitle">Жобалар тізімі</h2>
+        <ul class="cards">
+          <li class="card card--project">
+            <h3 class="card__title" id="project-1-title" data-i18n="projects.p1.title">ubt-peak</h3>
+            <p class="card__text" data-i18n="projects.p1.text">ҰБТ-ға дайындалуға арналған бағдарлама</p>
+            <a class="card__link" href="https://github.com/nurlybeksultan24-pixel/ubt-peak" target="_blank" rel="noopener noreferrer" aria-describedby="project-1-title"><span data-i18n="projects.link">GitHub-та ашу</span><span class="icon icon--external" aria-hidden="true"></span><span class="visually-hidden" data-i18n="a11y.newTab">(жаңа қойындыда ашылады)</span></a>
+          </li>
+          <li class="card card--project">
+            <h3 class="card__title" id="project-2-title" data-i18n="projects.p2.title">PP2 / pygame</h3>
+            <p class="card__text" data-i18n="projects.p2.text">Pygame-де жасалған бірнеше жоба</p>
+            <a class="card__link" href="https://github.com/nurlybeksultan24-pixel/PP2/tree/main/TSIS1" target="_blank" rel="noopener noreferrer" aria-describedby="project-2-title"><span data-i18n="projects.link">GitHub-та ашу</span><span class="icon icon--external" aria-hidden="true"></span><span class="visually-hidden" data-i18n="a11y.newTab">(жаңа қойындыда ашылады)</span></a>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <nav aria-label="Төменгі мәзір" data-i18n-attr="aria-label:footer.label">
+        <ul class="site-footer__links">
+          <li><a href="https://github.com/nurlybeksultan24-pixel" target="_blank" rel="noopener noreferrer"><span class="icon icon--github" aria-hidden="true"></span><span data-i18n="footer.github">GitHub</span> <span class="visually-hidden" data-i18n="a11y.newTab">(жаңа қойындыда ашылады)</span></a></li>
+          <li><a href="mailto:nurlybeksultan24@gmail.com"><span class="icon icon--mail" aria-hidden="true"></span><span data-i18n="footer.email">Пошта</span></a></li>
+          <li><a href="contact.html#privacy" data-i18n="footer.privacy">Құпиялылық</a></li>
+        </ul>
+      </nav>
+      <p class="site-footer__copy">© <span id="year">2026</span> <span data-i18n="site.name">Нұрлыбек Сұлтан</span></p>
+    </div>
+  </footer>
+</body>
+</html>

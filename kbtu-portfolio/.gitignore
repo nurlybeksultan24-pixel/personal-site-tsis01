@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.env
+.env.*
+.vscode/
+.idea/
+node_modules/
+dist/
